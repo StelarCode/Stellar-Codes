@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Stellar Code</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #151613;
+            color: #fff;
+        }
+
+        /* NAVBAR */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background: #004f39;
+        }
+
+        header h1 {
+            margin: 0;
+            color: #fffaca;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* HERO */
+        .hero {
+            height: 90vh;
+            display: flex;
+            align-items: center;
+           -content: space-between;
+            padding: 0 50px;
+
+            background: linear-gradient(
+        rgba(0, 79, 57, 0.8),
+        rgba(21, 22, 19, 0.9)
+    ),
+    url("https://images.unsplash.com/photo-1556761175-b413da4baf72");
+
+    background-size: cover;
+    background-position: center;
+}
+
+        .hero-text {
+            max-width: 500px;
+        }
+
+        .hero h2 {
+            font-size: 50px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #ccc;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background: #fffaca;
+            color: #004f39;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        /* SERVICIOS */
+        .services {
+            padding: 60px 50px;
+            background: #fffaca;
+            color: #004f39;
+            text-align: center;
+        }
+
+        .services h2 {
+            margin-bottom: 40px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: space-around;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            width: 30%;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #004f39;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <h1>Stellar Code</h1>
+        <nav>
+            <a href="#">Servicios</a>
+            <a href="#">Resultados</a>
+            <a href="#">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-text">
+            <h2>Impulsamos tu negocio 🚀</h2>
+            <p>Marketing digital para empresas que quieren crecer en redes y ventas.</p>
+            <a href="#" class="btn">Solicitar asesoría</a>
+        </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="services">
+        <h2>Nuestros servicios</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Redes Sociales</h3>
+                <p>Gestión profesional de Instagram, Facebook y TikTok.</p>
+            </div>
+
+            <div class="card">
+                <h3>Publicidad</h3>
+                <p>Campañas en Facebook Ads y Google Ads.</p>
+            </div>
+
+            <div class="card">
+                <h3>Diseño</h3>
+                <p>Contenido visual que atrae clientes.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Stellar Code - Marketing Digital</p>
+    </footer>
+
+</body>
+</html>
